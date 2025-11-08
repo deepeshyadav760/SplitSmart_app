@@ -3,7 +3,6 @@
 A modern, user-friendly expense splitting application built with Python. SplitSmart helps you manage shared expenses with friends, family, or roommates with ease.
 
 ![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## 📋 Table of Contents
 
